@@ -1,0 +1,182 @@
+{
+  "identity": {
+    "name": "SafeRaho",
+    "core_concept": "Daily Check-in Safety App",
+    "archetype": "The Guardian (Trust, Reliability, Warmth)",
+    "emotional_tone": "Reassuring, Calm, Urgent (when needed)",
+    "target_audience": "Elderly parents, Students, Professionals living alone",
+    "design_principles": [
+      "Clarity over Coolness: Text must be readable by 70-year-olds.",
+      "One Action Rule: The main screen has ONE job.",
+      "Feedback is King: Every tap must have a reaction (sound, vibration, animation).",
+      "Language First: Hindi and English are first-class citizens."
+    ]
+  },
+  "typography": {
+    "primary_font": "Noto Sans",
+    "primary_font_url": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;700&display=swap",
+    "secondary_font": "Outfit",
+    "secondary_font_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap",
+    "usage": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weight": "700",
+        "tracking": "-0.02em",
+        "description": "Use for English Headings to add character. Use Noto Sans for Hindi Headings."
+      },
+      "body": {
+        "family": "Noto Sans, sans-serif",
+        "weight": "400",
+        "line_height": "1.6",
+        "description": "Primary font for all content, ensuring legibility in both English and Hindi."
+      },
+      "ui_elements": {
+        "family": "Noto Sans, sans-serif",
+        "weight": "500",
+        "description": "Buttons, Labels, Inputs."
+      }
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold",
+      "h2": "text-3xl md:text-4xl font-semibold",
+      "h3": "text-2xl font-semibold",
+      "body_lg": "text-lg md:text-xl",
+      "body": "text-base",
+      "caption": "text-sm text-muted-foreground"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#059669",
+        "foreground": "#FFFFFF",
+        "hover": "#047857",
+        "active": "#064E3B",
+        "description": "Emerald Green - Deep, trusting, not 'radioactive' default green."
+      },
+      "secondary": {
+        "DEFAULT": "#EA580C",
+        "foreground": "#FFFFFF",
+        "description": "Burnt Orange - For warnings and non-critical alerts."
+      },
+      "destructive": {
+        "DEFAULT": "#DC2626",
+        "foreground": "#FFFFFF",
+        "description": "Signal Red - For missed check-ins and danger states."
+      },
+      "background": {
+        "DEFAULT": "#F9FAFB",
+        "paper": "#FFFFFF",
+        "subtle": "#F3F4F6"
+      },
+      "text": {
+        "primary": "#111827",
+        "secondary": "#4B5563",
+        "muted": "#9CA3AF"
+      },
+      "border": "#E5E7EB"
+    },
+    "gradients": {
+      "safety_pulse": "radial-gradient(circle, rgba(5,150,105,0.2) 0%, rgba(5,150,105,0) 70%)"
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-md mx-auto min-h-screen bg-background shadow-2xl overflow-hidden relative",
+    "spacing": {
+      "section_gap": "space-y-8",
+      "element_gap": "space-y-4",
+      "padding_screen": "p-6 md:p-8"
+    },
+    "grid_system": {
+      "dashboard_stats": "grid grid-cols-2 gap-4",
+      "contacts_list": "flex flex-col gap-3"
+    },
+    "z_index": {
+      "toast": 50,
+      "modal": 40,
+      "sticky_nav": 30,
+      "content": 10,
+      "background": 0
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary_action": {
+        "base": "w-full rounded-2xl py-4 text-lg font-bold shadow-lg transition-all duration-200 active:scale-95",
+        "variant_safe": "bg-primary text-white hover:bg-primary/90 shadow-primary/20",
+        "variant_danger": "bg-destructive text-white hover:bg-destructive/90 shadow-destructive/20"
+      },
+      "secondary": "h-12 rounded-xl border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-slate-700 font-medium",
+      "ghost": "hover:bg-slate-100 text-slate-600 font-medium"
+    },
+    "cards": {
+      "base": "bg-white rounded-2xl border border-slate-100 shadow-sm p-6",
+      "interactive": "bg-white rounded-2xl border border-slate-100 shadow-sm p-6 hover:shadow-md transition-shadow cursor-pointer",
+      "stats": "bg-slate-50 rounded-xl p-4 border border-slate-100 text-center"
+    },
+    "inputs": {
+      "base": "h-14 rounded-xl border-slate-200 bg-white px-4 text-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all",
+      "label": "text-sm font-medium text-slate-600 mb-2 block"
+    },
+    "navigation": {
+      "bottom_bar": "fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-lg border-t border-slate-100 h-16 flex items-center justify-around z-30 max-w-md mx-auto"
+    },
+    "checkin_button": {
+      "container": "relative flex items-center justify-center w-64 h-64 mx-auto my-8",
+      "button": "w-48 h-48 rounded-full bg-gradient-to-br from-green-500 to-emerald-600 text-white shadow-2xl shadow-green-200 flex items-center justify-center flex-col z-10 active:scale-95 transition-transform duration-100",
+      "pulse_ring": "absolute inset-0 rounded-full border-4 border-green-100 animate-ping opacity-75"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "floating": "0 10px 40px -10px rgba(0, 0, 0, 0.1)"
+    },
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-xl",
+      "pill": "rounded-full"
+    },
+    "glassmorphism": {
+      "overlay": "bg-white/70 backdrop-blur-xl border border-white/20"
+    }
+  },
+  "motion": {
+    "micro_interactions": {
+      "button_press": "scale-95",
+      "hover_lift": "-translate-y-1"
+    },
+    "transitions": {
+      "default": "transition-all duration-300 ease-out",
+      "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500"
+    },
+    "animations": {
+      "pulse": "animate-pulse",
+      "bounce": "animate-bounce",
+      "ping": "animate-ping"
+    }
+  },
+  "assets": {
+    "image_style": "Warm, authentic, high-context. Avoid generic stock 3D icons. Use real people or friendly flat illustrations.",
+    "icon_library": "Lucide React (Rounded)",
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1665250855519-25e3f817a96f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxJbmRpYW4lMjBmYW1pbHklMjBoYXBweSUyMHNhZmV0eXxlbnwwfHx8fDE3NzI3OTYxMjZ8MA&ixlib=rb-4.1.0&q=85",
+      "elderly_user": "https://images.unsplash.com/photo-1758691030887-cd65ed177034?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxlbGRlcmx5JTIwcGVyc29uJTIwdXNpbmclMjBzbWFydHBob25lJTIwaGFwcHl8ZW58MHx8fHwxNzcyNzk2MTI3fDA&ixlib=rb-4.1.0&q=85",
+      "family_reunion": "https://images.unsplash.com/photo-1711011476848-7bad9f04379c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBmYW1pbHklMjBoYXBweSUyMHNhZmV0eXxlbnwwfHx8fDE3NzI3OTYxMjZ8MA&ixlib=rb-4.1.0&q=85",
+      "student_safety": "https://images.unsplash.com/photo-1659352790654-058e9077a4f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBmYW1pbHklMjBoYXBweSUyMHNhZmV0eXxlbnwwfHx8fDE3NzI3OTYxMjZ8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "accessibility": {
+    "contrast_check": "All text must pass AA standard (4.5:1). Primary Green on White passes.",
+    "touch_targets": "Minimum 44x44px for all interactive elements.",
+    "testing": "All interactive elements MUST have data-testid attributes (e.g., data-testid='login-btn').",
+    "screen_readers": "All images must have alt text. Icons should be aria-hidden if decorative."
+  },
+  "universal_guidelines": {
+    "component_reuse": "Prioritize Shadcn UI components. Customize them via Tailwind classes rather than rewriting logic.",
+    "testing_attributes": "MANDATORY: Add data-testid to every button, input, link, and major container.",
+    "theme_mode": "Light Mode default. Dark mode optional but not priority for this demographic.",
+    "language_support": "Ensure UI creates space for Hindi text (which can be 20% wider/taller than English)."
+  },
+  "instructions_to_main_agent": "Focus on the 'Check-in' experience. It should feel ceremonious yet simple. The button is the heart of the app. Use the provided colors and typography to build a UI that feels like a trusted companion, not a utility tool. Implement the 'Heartbeat' animation for the main button."
+}
